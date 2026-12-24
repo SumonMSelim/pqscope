@@ -1,0 +1,16 @@
+metadata:
+  id: "CKV2_PQC_1"
+  name: "Ensure TLS load balancer listeners use a post-quantum security policy"
+  category: "ENCRYPTION"
+definition:
+  or:
+    - cond_type: attribute
+      resource_types: [aws_lb_listener, aws_alb_listener]
+      attribute: protocol
+      operator: not_within
+      value: [HTTPS, TLS]
+    - cond_type: attribute
+      resource_types: [aws_lb_listener, aws_alb_listener]
+      attribute: ssl_policy
+      operator: regex_match
+      value: "^ELBSecurityPolicy-TLS13-.*PQ-20[0-9]{2}-[0-9]{2}$"

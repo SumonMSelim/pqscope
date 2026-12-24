@@ -1,0 +1,38 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PqscopeDiscover",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:DescribeRegions",
+        "kms:ListKeys",
+        "kms:DescribeKey",
+        "acm:ListCertificates",
+        "acm-pca:ListCertificateAuthorities",
+        "acm-pca:DescribeCertificateAuthority",
+        "elasticloadbalancing:DescribeLoadBalancers",
+        "elasticloadbalancing:DescribeListeners",
+        "cloudfront:ListDistributions",
+        "cloudfront:ListPublicKeys",
+        "rolesanywhere:ListTrustAnchors",
+        "cognito-idp:ListUserPools",
+        "cognito-idp:DescribeUserPool",
+        "transfer:ListServers",
+        "transfer:DescribeServer",
+        "transfer:DescribeSecurityPolicy",
+        "tag:GetResources"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "PqscopeApiGateway",
+      "Effect": "Allow",
+      "Action": "apigateway:GET",
+      "Resource": [
+        "arn:aws:apigateway:*::/domainnames",
+        "arn:aws:apigateway:*::/restapis"
+      ]
+    }
+  ]
+}

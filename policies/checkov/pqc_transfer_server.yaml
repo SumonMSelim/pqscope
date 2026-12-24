@@ -1,0 +1,10 @@
+metadata:
+  id: "CKV2_PQC_2"
+  name: "Ensure Transfer Family servers use a post-quantum SSH security policy"
+  category: "ENCRYPTION"
+definition:
+  cond_type: attribute
+  resource_types: [aws_transfer_server]
+  attribute: security_policy_name
+  operator: within
+  value: [TransferSecurityPolicy-2025-03, TransferSecurityPolicy-FIPS-2025-03]

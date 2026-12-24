@@ -1,0 +1,4 @@
+# Transfer Family SFTP servers must offer ML-KEM hybrid key exchange.
+rule transfer_pq_ssh_policy when resourceType == "AWS::Transfer::Server" {
+    configuration.SecurityPolicyName IN ["TransferSecurityPolicy-2025-03", "TransferSecurityPolicy-FIPS-2025-03"]
+}
