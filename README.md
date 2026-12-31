@@ -82,8 +82,8 @@ It uses two tags on each resource (on a load balancer, they apply to its listene
 
 | Tier | Rule | Target |
 | :-- | :-- | :-- |
-| P1 | Key exchange or encryption, shelf life of 10 years or more, **or no shelf-life tag** | End of 2030 |
-| P2 | Key exchange or encryption, shorter shelf life | 2035 |
+| P1 | Key exchange or encryption, shelf life of 10 years or more, **or no shelf-life tag** | End of 2027 |
+| P2 | Key exchange or encryption, shorter shelf life | End of 2028 |
 | P3 | Signatures and certificates | Their own track |
 
 The 10-year line is the EU PQC roadmap's "high risk" definition. A missing tag counts as high risk until the owner sets it. `-csv` also writes a risk register with empty `decision` and `review_date` columns for owners to fill in.

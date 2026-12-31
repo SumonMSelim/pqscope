@@ -18,8 +18,8 @@ func PrintScorecard(w io.Writer, c scorecard.Card, withPrev bool) error {
 		fmt.Fprintf(w, "| %s | %d | %d | %s |\n", name, n.Done, n.Total, share(n))
 	}
 	row("All", c.All)
-	row("P1, confidentiality, 10+ years or unknown (by 2030)", c.ByTier[prioritize.P1])
-	row("P2, confidentiality, under 10 years (by 2035)", c.ByTier[prioritize.P2])
+	row("P1, confidentiality, 10+ years or unknown (by 2027)", c.ByTier[prioritize.P1])
+	row("P2, confidentiality, under 10 years (by 2028)", c.ByTier[prioritize.P2])
 	row("P3, signatures and certificates", c.ByTier[prioritize.P3])
 	fmt.Fprintf(w, "\nOpen items: %d. With an owner: %d. With a shelf life: %d.\n", c.Open, c.OpenWithOwner, c.OpenWithShelfLife)
 	if !withPrev {

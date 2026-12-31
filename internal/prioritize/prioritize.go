@@ -6,7 +6,9 @@
 //     after the fact.
 //   - Rank confidentiality by shelf life. The EU PQC roadmap calls a use case
 //     high risk "if compromising confidentiality after 10 years or more would
-//     still cause significant damage", and wants it migrated by the end of 2030.
+//     still cause significant damage". NIST disallows new key establishment
+//     on curves under 384 bits after 2027 and deprecates RSA and larger curves
+//     after 2028, so P1 targets end of 2027 and P2 end of 2028.
 //   - An unknown shelf life counts as high until its owner says otherwise.
 package prioritize
 
@@ -31,8 +33,8 @@ const HighRiskYears = 10
 type Priority string
 
 const (
-	P1 Priority = "P1" // confidentiality, shelf life of 10+ years or unknown: by end of 2030
-	P2 Priority = "P2" // confidentiality, shorter shelf life: by 2035
+	P1 Priority = "P1" // confidentiality, shelf life of 10+ years or unknown: by end of 2027
+	P2 Priority = "P2" // confidentiality, shorter shelf life: by end of 2028
 	P3 Priority = "P3" // authenticity (signatures, certificates): its own track
 )
 
