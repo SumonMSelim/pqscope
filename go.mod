@@ -12,7 +12,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/apigateway v1.55.3
 	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.81.1
 	github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider v1.83.0
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.357.0
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0
 	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.3
 	github.com/aws/aws-sdk-go-v2/service/kms v1.66.0
 	github.com/aws/aws-sdk-go-v2/service/organizations v1.66.3

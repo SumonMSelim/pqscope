@@ -24,8 +24,8 @@ github.com/aws/aws-sdk-go-v2/service/cloudfront v1.81.1 h1:hR1yxwgE+IKghrd11G5XY
 github.com/aws/aws-sdk-go-v2/service/cloudfront v1.81.1/go.mod h1:Wgjb9DZe1rB36naFH5nrZW15ItpEGr0K4toNQBG+Qac=
 github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider v1.83.0 h1:nPL9MPQJqT4ZatQ6qz3YbHZMZnifSkE7zI/w+rmoD1U=
 github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider v1.83.0/go.mod h1:2+dcUFif+RXMGS3u7fT2Bf/jBmyw6nKomk8pKQCwYu4=
-github.com/aws/aws-sdk-go-v2/service/ec2 v1.357.0 h1:GD+nDYJ2RVfALqA6m2mpRDP+YUQumrt5SWaW0rhNTrY=
-github.com/aws/aws-sdk-go-v2/service/ec2 v1.357.0/go.mod h1:pq032Hh/0ysJf3obADMJxDg8YVlsSJ/aXy3Mk3V6nII=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0 h1:JeA3SM5JOo+m1HNH00lsk71YNkRbQM2ec5h2oJ5/Lwo=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0/go.mod h1:pq032Hh/0ysJf3obADMJxDg8YVlsSJ/aXy3Mk3V6nII=
 github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.3 h1:GZ3E2gD5HW6FpJzRdvcapoBRrLV0jcQmUZ64v0I460A=
 github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.3/go.mod h1:bLtQCvB5AIJ5TQNbQc9vfDFVKccL5ABKNBlE4XrAtZc=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.32 h1:Uzg9h+4UW+oUPB4Y+TEFJ//1FmPwfIVCYLQT66HA0vE=
