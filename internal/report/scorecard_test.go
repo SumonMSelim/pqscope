@@ -22,7 +22,7 @@ func TestPrintScorecard(t *testing.T) {
 		t.Fatal(err)
 	}
 	out := buf.String()
-	for _, want := range []string{"| All | 1 | 3 | 33% |", "(by 2030) | 1 | 2 | 50% |", "(by 2035) | 0 | 0 | - |",
+	for _, want := range []string{"| All | 1 | 3 | 33% |", "(by 2027) | 1 | 2 | 50% |", "(by 2028) | 0 | 0 | - |",
 		"With an owner: 1.", "0 fixed, 0 new, 1 regressed", "### Regressed", "`arn:listener/x`"} {
 		if !strings.Contains(out, want) {
 			t.Errorf("output lacks %q:\n%s", want, out)
