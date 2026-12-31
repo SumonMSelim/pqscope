@@ -1,6 +1,6 @@
 # pqscope
 
-**Find where your cloud still uses quantum-vulnerable cryptography, rank it, and prove the fixes.**
+**Find where your cloud still uses quantum-vulnerable cryptography, rank it, and verify the fixes.**
 
 <p>
   <a href="https://github.com/SumonMSelim/pqscope/actions/workflows/test.yml"><img alt="Test" src="https://img.shields.io/github/actions/workflow/status/SumonMSelim/pqscope/test.yml?style=for-the-badge&label=Test"></a>
